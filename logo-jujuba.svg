@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#701A75"/>
+    </linearGradient>
+    <radialGradient id="furGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="68%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </radialGradient>
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="120" height="120" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <!-- Fundo roxo escuro -->
+    <rect width="120" height="120" fill="url(#bgGrad)"/>
+
+    <!-- Algumas poucas jujubas espalhadas ao fundo -->
+    <g opacity="0.9">
+      <path d="M10,24 C10,14 23,14 23,24 L24,27 L9,27 Z" fill="#EC4899" transform="rotate(-18 16 22)"/>
+      <path d="M96,22 C96,12 109,12 109,22 L110,25 L95,25 Z" fill="#FACC15" transform="rotate(18 102 20)"/>
+      <path d="M8,66 C8,56 21,56 21,66 L22,69 L7,69 Z" fill="#10B981" transform="rotate(-15 14 64)"/>
+      <path d="M98,64 C98,54 111,54 111,64 L112,67 L97,67 Z" fill="#FB923C" transform="rotate(16 104 62)"/>
+      <path d="M16,102 C16,92 29,92 29,102 L30,105 L15,105 Z" fill="#38BDF8" transform="rotate(12 22 100)"/>
+      <circle cx="15" cy="19" r="1.1" fill="#FFF" opacity="0.8"/>
+      <circle cx="102" cy="17" r="1.1" fill="#FFF" opacity="0.8"/>
+      <circle cx="14" cy="61" r="1.1" fill="#FFF" opacity="0.8"/>
+      <circle cx="104" cy="59" r="1.1" fill="#FFF" opacity="0.8"/>
+    </g>
+
+    <!-- Dólmã (roupa de cozinheira) -->
+    <g>
+      <path d="M22,120 C24,90 38,80 60,80 C82,80 96,90 98,120 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+      <!-- Sobreposição e botões do dólmã -->
+      <path d="M52,82 L52,120" stroke="#CBD5E1" stroke-width="1.3"/>
+      <circle cx="46" cy="96" r="1.8" fill="#475569"/>
+      <circle cx="46" cy="106" r="1.8" fill="#475569"/>
+      <circle cx="58" cy="96" r="1.8" fill="#475569"/>
+      <circle cx="58" cy="106" r="1.8" fill="#475569"/>
+      <!-- Lenço rosa de chef no pescoço -->
+      <path d="M44,80 Q60,88 76,80 L68,90 L60,86 L52,90 Z" fill="#EC4899" stroke="#BE185D" stroke-width="1.1"/>
+    </g>
+
+    <!-- Orelhas redondas e fofas da onça -->
+    <circle cx="35" cy="40" r="10" fill="#D97706"/>
+    <circle cx="35" cy="40" r="6" fill="#78350F"/>
+    <circle cx="85" cy="40" r="10" fill="#D97706"/>
+    <circle cx="85" cy="40" r="6" fill="#78350F"/>
+
+    <!-- Rosto redondo e fofo da onça -->
+    <ellipse cx="60" cy="60" rx="29" ry="26" fill="url(#furGrad)"/>
+
+    <!-- Manchas de onça-pintada -->
+    <g fill="#451A03" opacity="0.85">
+      <circle cx="38" cy="51" r="2.6"/>
+      <circle cx="35" cy="59" r="2.2"/>
+      <circle cx="41" cy="65" r="2.0"/>
+      <circle cx="82" cy="51" r="2.6"/>
+      <circle cx="85" cy="59" r="2.2"/>
+      <circle cx="79" cy="65" r="2.0"/>
+      <circle cx="49" cy="43" r="2.0"/>
+      <circle cx="71" cy="43" r="2.0"/>
+      <circle cx="60" cy="42" r="2.2"/>
+    </g>
+
+    <!-- Focinho claro -->
+    <ellipse cx="60" cy="69" rx="15" ry="11" fill="#FEF3C7"/>
+
+    <!-- Bochechas rosadas -->
+    <ellipse cx="42" cy="66" rx="4.2" ry="2.4" fill="#F472B6" opacity="0.45"/>
+    <ellipse cx="78" cy="66" rx="4.2" ry="2.4" fill="#F472B6" opacity="0.45"/>
+
+    <!-- Olhos redondos, grandes e fofos -->
+    <circle cx="48" cy="56" r="4.5" fill="#1F2937"/>
+    <circle cx="49.5" cy="54.3" r="1.7" fill="#FFFFFF"/>
+    <circle cx="46.7" cy="57.4" r="0.8" fill="#FFFFFF"/>
+    <circle cx="72" cy="56" r="4.5" fill="#1F2937"/>
+    <circle cx="73.5" cy="54.3" r="1.7" fill="#FFFFFF"/>
+    <circle cx="70.7" cy="57.4" r="0.8" fill="#FFFFFF"/>
+
+    <!-- Nariz rosa e sorriso simpático -->
+    <path d="M55,64 Q60,61.5 65,64 L60,69 Z" fill="#EC4899"/>
+    <path d="M60,69 L60,72.5 M53.5,73 Q60,78 66.5,73" stroke="#451A03" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- Bigodes delicados -->
+    <g stroke="#78350F" stroke-width="1.2" stroke-linecap="round" opacity="0.65">
+      <line x1="45" y1="67" x2="34" y2="65"/>
+      <line x1="45" y1="70.5" x2="34" y2="72"/>
+      <line x1="75" y1="67" x2="86" y2="65"/>
+      <line x1="75" y1="70.5" x2="86" y2="72"/>
+    </g>
+
+    <!-- Chapéu de Mestre-Cuca -->
+    <g>
+      <path d="M37,36 C28,31 30,16 42,16 C45,7 56,5 60,5 C64,5 75,7 78,16 C90,16 92,31 83,36 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+      <path d="M47,18 C48,23 48,29 48,34" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <path d="M60,14 C60,21 60,28 60,34" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <path d="M73,18 C72,23 72,29 72,34" stroke="#CBD5E1" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <rect x="37" y="32" width="46" height="8" rx="2.5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+    </g>
+
+    <!-- Hambúrguer + patas segurando -->
+    <g transform="translate(0, 3)">
+      <path d="M41,106 C41,113 79,113 79,106 Z" fill="#D97706" stroke="#78350F" stroke-width="1.1"/>
+      <rect x="39" y="101" width="42" height="5.5" rx="2.7" fill="#5C2D16" stroke="#3B1A0B" stroke-width="1"/>
+      <path d="M40,101 L80,101 L76,105 L69,102 L62,106 L55,102 L48,105 Z" fill="#FACC15"/>
+      <path d="M39,99 Q44,96 49,99 Q54,102 60,99 Q66,96 71,99 Q76,102 81,99" stroke="#22C55E" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <rect x="43" y="96" width="34" height="2.8" rx="1.4" fill="#EF4444"/>
+      <path d="M40,96 C40,86 80,86 80,96 Z" fill="#F59E0B" stroke="#78350F" stroke-width="1.1"/>
+      <g fill="#FEF3C7">
+        <ellipse cx="50" cy="91" rx="1.3" ry="0.7" transform="rotate(-15 50 91)"/>
+        <ellipse cx="58" cy="89" rx="1.3" ry="0.7"/>
+        <ellipse cx="66" cy="90.5" rx="1.3" ry="0.7" transform="rotate(15 66 90.5)"/>
+        <ellipse cx="72" cy="93" rx="1.1" ry="0.6" transform="rotate(20 72 93)"/>
+      </g>
+
+      <!-- Pata esquerda -->
+      <g>
+        <ellipse cx="36" cy="102" rx="8" ry="6" fill="#F59E0B" stroke="#78350F" stroke-width="1.2" transform="rotate(-15 36 102)"/>
+        <circle cx="33" cy="100" r="1.3" fill="#451A03"/>
+        <circle cx="36" cy="104" r="1.1" fill="#451A03"/>
+        <path d="M41,98 L44,97 M42,101 L45,101 M41,104 L44,105" stroke="#FFFBEB" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+
+      <!-- Pata direita -->
+      <g>
+        <ellipse cx="84" cy="102" rx="8" ry="6" fill="#F59E0B" stroke="#78350F" stroke-width="1.2" transform="rotate(15 84 102)"/>
+        <circle cx="87" cy="100" r="1.3" fill="#451A03"/>
+        <circle cx="84" cy="104" r="1.1" fill="#451A03"/>
+        <path d="M79,98 L76,97 M78,101 L75,101 M79,104 L76,105" stroke="#FFFBEB" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>
