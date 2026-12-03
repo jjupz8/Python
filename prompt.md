@@ -7,4 +7,4 @@ Faça nesta ordem:
 3. server.py: crie a rota que chama a função.
 4. TELA: na tela de Resumo, crie um card com gráfico de barras no mesmo estilo dos cards existentes. fetch com try/catch e mensagem amigável se a API cair.
 5. TESTE: rode a função no terminal, chame a rota com curl e confirme que os números da tela batem com os da função.
-6. EXPLICAÇÃO: explique a função nova linha por linha, em linguagem simples.
+6. EXPLICAÇÃO: explique a função nova linha por linha, em linguagem simples
